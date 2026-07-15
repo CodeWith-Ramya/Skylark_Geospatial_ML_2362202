@@ -1,0 +1,12 @@
+data/
+dataset/
+input/
+model/
+models/
+release/
+*.onnx
+*.pt
+*.tif
+*.tiff
+.git/
+__pycache__/

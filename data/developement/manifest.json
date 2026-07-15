@@ -1,0 +1,21 @@
+{
+  "scenes": [
+    {
+      "raster_path": "rasters/dev_001.tif",
+      "scene_id": "dev_001"
+    },
+    {
+      "raster_path": "rasters/dev_002.tif",
+      "scene_id": "dev_002"
+    },
+    {
+      "raster_path": "rasters/dev_003.tif",
+      "scene_id": "dev_003"
+    },
+    {
+      "raster_path": "rasters/dev_004.tif",
+      "scene_id": "dev_004"
+    }
+  ],
+  "schema_version": "1.0"
+}
