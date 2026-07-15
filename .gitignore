@@ -1,0 +1,13 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+
+# Large geospatial data
+*.tif
+*.tiff
+
+# Model files
+*.onnx
