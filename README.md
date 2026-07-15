@@ -1,4 +1,4 @@
-# Starter submission
+# SkyLark Geospatial ML 
 
 This archive defines the required ENTRYPOINT interface and emits empty, schema-valid predictions. Replace the body of `solution/infer.py` with your implementation.
 
